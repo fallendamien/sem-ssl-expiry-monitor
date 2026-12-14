@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:51:24.926Z",
+  "generatedAt": "2026-12-14T12:37:44.433Z",
   "successCount": 5,
   "failCount": 0,
   "domains": [
@@ -11,10 +11,10 @@
       "issuer": "Sectigo Limited",
       "pricing": "RM539.00",
       "billingCycle": "Annually",
-      "status": "Active",
+      "status": "Warning",
       "expiryDate": "2027-03-13T23:59:59.000Z",
-      "daysLeft": 91,
-      "lastChecked": "2026-12-13T11:51:12.940Z",
+      "daysLeft": 90,
+      "lastChecked": "2026-12-14T12:37:41.698Z",
       "checkHost": "ksp.mpkk.gov.my",
       "source": "live",
       "error": null
@@ -29,8 +29,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 42,
-      "lastChecked": "2026-12-13T11:51:13.652Z",
+      "daysLeft": 41,
+      "lastChecked": "2026-12-14T12:37:42.435Z",
       "checkHost": "skp.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -45,8 +45,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 42,
-      "lastChecked": "2026-12-13T11:51:14.369Z",
+      "daysLeft": 41,
+      "lastChecked": "2026-12-14T12:37:43.171Z",
       "checkHost": "skpadmin.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -61,8 +61,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-02-16T23:59:59.000Z",
-      "daysLeft": 66,
-      "lastChecked": "2026-12-13T11:51:14.922Z",
+      "daysLeft": 65,
+      "lastChecked": "2026-12-14T12:37:43.698Z",
       "checkHost": "pspstaging.htpsmartsolution.com.my",
       "source": "live",
       "error": null
@@ -72,16 +72,16 @@
       "name": "*.penang.my",
       "productName": "SSL Certificates",
       "certificateType": "Essential Wildcard SSL",
-      "issuer": "Sectigo (formerly Comodo CA)",
+      "issuer": "Sectigo Limited",
       "pricing": "RM539.00",
       "billingCycle": "Annually",
-      "status": "Expired",
-      "expiryDate": "2026-09-14T23:59:59.000Z",
-      "daysLeft": -89,
-      "lastChecked": "2026-12-13T11:51:24.926Z",
+      "status": "Active",
+      "expiryDate": "2027-03-25T23:59:59.000Z",
+      "daysLeft": 102,
+      "lastChecked": "2026-12-14T12:37:44.433Z",
       "checkHost": "psp.penang.my",
-      "source": "fallback",
-      "error": "Timed out connecting to psp.penang.my"
+      "source": "live",
+      "error": null
     }
   ]
 }
