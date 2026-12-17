@@ -29,6 +29,6 @@ dist-ssr
 
 # Agentic AI folders (machine-specific symlinks, not portable across machines)
 # Keep: AGENTS.md, WINDSURF.md, CLAUDE.md, .codex/instructions.md (portable text files)
-.windsurf/
+.agents/
 .claude/
 .codex/skills/
