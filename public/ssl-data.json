@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:06:02.908Z",
+  "generatedAt": "2026-12-17T04:46:13.408Z",
   "successCount": 5,
   "failCount": 0,
   "domains": [
@@ -13,8 +13,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-03-13T23:59:59.000Z",
-      "daysLeft": 88,
-      "lastChecked": "2026-12-16T11:05:59.889Z",
+      "daysLeft": 87,
+      "lastChecked": "2026-12-17T04:46:10.370Z",
       "checkHost": "ksp.mpkk.gov.my",
       "source": "live",
       "error": null
@@ -29,8 +29,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 39,
-      "lastChecked": "2026-12-16T11:06:00.610Z",
+      "daysLeft": 38,
+      "lastChecked": "2026-12-17T04:46:11.097Z",
       "checkHost": "skp.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -45,8 +45,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 39,
-      "lastChecked": "2026-12-16T11:06:01.308Z",
+      "daysLeft": 38,
+      "lastChecked": "2026-12-17T04:46:11.822Z",
       "checkHost": "skpadmin.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -61,8 +61,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-02-16T23:59:59.000Z",
-      "daysLeft": 63,
-      "lastChecked": "2026-12-16T11:06:01.907Z",
+      "daysLeft": 62,
+      "lastChecked": "2026-12-17T04:46:12.392Z",
       "checkHost": "pspstaging.htpsmartsolution.com.my",
       "source": "live",
       "error": null
@@ -77,8 +77,8 @@
       "billingCycle": "Annually",
       "status": "Active",
       "expiryDate": "2027-03-25T23:59:59.000Z",
-      "daysLeft": 100,
-      "lastChecked": "2026-12-16T11:06:02.908Z",
+      "daysLeft": 99,
+      "lastChecked": "2026-12-17T04:46:13.408Z",
       "checkHost": "psp.penang.my",
       "source": "live",
       "error": null
