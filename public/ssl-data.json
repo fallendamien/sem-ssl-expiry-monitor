@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:04:00.704Z",
+  "generatedAt": "2026-12-19T03:58:50.748Z",
   "successCount": 5,
   "failCount": 0,
   "domains": [
@@ -8,16 +8,16 @@
       "name": "*.mpkk.gov.my",
       "productName": "SSL Certificates",
       "certificateType": "Essential Wildcard SSL",
-      "issuer": "Sectigo (formerly Comodo CA)",
+      "issuer": "Sectigo Limited",
       "pricing": "RM539.00",
       "billingCycle": "Annually",
-      "status": "Expired",
-      "expiryDate": "2026-03-09T16:00:00.000Z",
-      "daysLeft": -283,
-      "lastChecked": "2026-12-18T04:03:45.445Z",
+      "status": "Warning",
+      "expiryDate": "2027-03-13T23:59:59.000Z",
+      "daysLeft": 85,
+      "lastChecked": "2026-12-19T03:58:48.137Z",
       "checkHost": "ksp.mpkk.gov.my",
-      "source": "fallback",
-      "error": "Timed out connecting to ksp.mpkk.gov.my"
+      "source": "live",
+      "error": null
     },
     {
       "id": "mpkubangpasu-gov-my-skp",
@@ -29,8 +29,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 37,
-      "lastChecked": "2026-12-18T04:03:52.400Z",
+      "daysLeft": 36,
+      "lastChecked": "2026-12-19T03:58:48.790Z",
       "checkHost": "skp.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -45,8 +45,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-01-23T23:59:59.000Z",
-      "daysLeft": 37,
-      "lastChecked": "2026-12-18T04:03:53.077Z",
+      "daysLeft": 36,
+      "lastChecked": "2026-12-19T03:58:49.440Z",
       "checkHost": "skpadmin.mpkubangpasu.gov.my",
       "source": "live",
       "error": null
@@ -61,8 +61,8 @@
       "billingCycle": "Annually",
       "status": "Warning",
       "expiryDate": "2027-02-16T23:59:59.000Z",
-      "daysLeft": 61,
-      "lastChecked": "2026-12-18T04:03:53.629Z",
+      "daysLeft": 60,
+      "lastChecked": "2026-12-19T03:58:49.876Z",
       "checkHost": "pspstaging.htpsmartsolution.com.my",
       "source": "live",
       "error": null
@@ -77,8 +77,8 @@
       "billingCycle": "Annually",
       "status": "Active",
       "expiryDate": "2027-03-25T23:59:59.000Z",
-      "daysLeft": 98,
-      "lastChecked": "2026-12-18T04:04:00.704Z",
+      "daysLeft": 97,
+      "lastChecked": "2026-12-19T03:58:50.748Z",
       "checkHost": "psp.penang.my",
       "source": "live",
       "error": null
